@@ -1,0 +1,21 @@
+# Binaries
+**/bin/Debug/
+
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
+# Other
+.claude/
